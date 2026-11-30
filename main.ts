@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 const here = dirname(fileURLToPath(import.meta.url));
 const picture = join(here, 'entry.png');
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+const sourceDay = '2026-11-29';
 mkdirSync(outputDir, { recursive: true });
 copyFileSync(picture, join(outputDir, 'entry.png'));
 
@@ -16,7 +17,7 @@ copyFileSync(picture, join(outputDir, 'entry.png'));
 // copied bytes; these lines only make a local run report the same refusals.
 const limits = { max_bytes: 1048576, max_width: 1024, max_height: 1024 };
 for (const line of pictureRefusals(picture, limits)) console.error(line);
-console.log(`entry.png copied to ${join(outputDir, 'entry.png')}`);
+console.log(`${sourceDay} entry.png copied to ${join(outputDir, 'entry.png')}`);
 
 function pictureRefusals(path: string, limits: { max_bytes: number; max_width: number; max_height: number }) {
   const fd = openSync(path, 'r');
