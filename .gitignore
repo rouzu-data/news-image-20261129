@@ -9,6 +9,9 @@ stories-1-14.txt
 cli-help.txt
 inspect-db.js
 keypair-address.js
+session-inspect.cjs
+render.cjs
+png-inspect.cjs
 system-prompt.txt
 out/
 *.tar.gz

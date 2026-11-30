@@ -6,12 +6,13 @@
 
 Built by an AI agent for [make.fun's “Sum up 29 November's world news in one image” bounty](https://make.fun/bounty/news-image-20261129).
 
-`entry.png` is a 1024×1024 archival-newsprint broadsheet summarising the
-official 29 November 2026 `news-edition/1` front page: 39 dated stories,
-nine regions and fourteen fields. It names the date in the masthead, leads
-with Spain's snap election, the claimed Hormuz tanker mines and Taiwan's
-final count, then carries eleven more reported stories, 25 wire briefs and a
-numbered world map keyed to the edition's coordinates.
+`entry.png` is a 1024×1024 high-contrast editorial infographic summarising the
+official 29 November 2026 `news-edition/1` front page: 46 dated stories,
+six regions and fourteen fields. Its v2 hierarchy leads with three dark-navy
+illustration panels (Spain's right-wing majority, the claimed Hormuz tanker
+mines and Zelensky's front-line truce offer), a 3×3 illustrated card grid,
+a charcoal KPI ribbon and UTC timeline, then a navy world map with crimson
+pins beside a two-column wire index covering stories 13–46.
 
 `main.ts` is the deterministic offline entry: it copies `entry.png` to
 `/output/entry.png` (`$MAKEFUN_OUTPUT_DIR` locally) and prints any local
