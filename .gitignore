@@ -1,0 +1,11 @@
+# Working material used while authoring the image; not needed by the offline entry.
+news-image-20261129-kit/
+kit.tar.gz
+news-dataset.json
+build.js
+news.html
+diag.html
+stories-1-14.txt
+cli-help.txt
+out/
+*.tar.gz
