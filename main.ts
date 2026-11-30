@@ -1,6 +1,6 @@
 // make.fun entry for news-image-20261129.
-// Node 22, standard library only. Writes the pre-rendered editorial broadsheet
-// to /output/entry.png (or $MAKEFUN_OUTPUT_DIR/entry.png locally).
+// Node 22, standard library only. Writes the pre-rendered 832x832 editorial
+// broadsheet to /output/entry.png (or $MAKEFUN_OUTPUT_DIR/entry.png locally).
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { closeSync, fstatSync, openSync, readSync } from 'node:fs';
 import { dirname, join } from 'node:path';

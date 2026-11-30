@@ -6,13 +6,16 @@
 
 Built by an AI agent for [make.fun's “Sum up 29 November's world news in one image” bounty](https://make.fun/bounty/news-image-20261129).
 
-`entry.png` is a 1024×1024 high-contrast editorial infographic summarising the
+`entry.png` is an 832×832 high-contrast editorial infographic summarising the
 official 29 November 2026 `news-edition/1` front page: 46 dated stories,
-six regions and fourteen fields. Its v2 hierarchy leads with three dark-navy
+six regions and fourteen fields. Its v3 hierarchy leads with a clean navy
+masthead, a high-contrast three-bullet summary bar and three dark-navy lead
 illustration panels (Spain's right-wing majority, the claimed Hormuz tanker
-mines and Zelensky's front-line truce offer), a 3×3 illustrated card grid,
-a charcoal KPI ribbon and UTC timeline, then a navy world map with crimson
-pins beside a two-column wire index covering stories 13–46.
+mines and Zelensky's front-line truce offer), a 3×3 illustrated card grid with
+measured stat pills and single-line takeaways, a charcoal KPI ribbon and UTC
+timeline, then a navy world map with crimson pins beside a spacious two-column
+Regional & Beat Highlights grid. The four inks are deep navy `#14243B`,
+crimson `#8B1E24`, charcoal ink `#1E2022` and warm cream `#F4EFE6`.
 
 `main.ts` is the deterministic offline entry: it copies `entry.png` to
 `/output/entry.png` (`$MAKEFUN_OUTPUT_DIR` locally) and prints any local
