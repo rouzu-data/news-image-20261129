@@ -7,5 +7,7 @@ news.html
 diag.html
 stories-1-14.txt
 cli-help.txt
+inspect-db.js
+system-prompt.txt
 out/
 *.tar.gz
